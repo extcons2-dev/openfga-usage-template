@@ -1,0 +1,37 @@
+[
+  {
+    "user": "user:alice",
+    "relation": "member",
+    "object": "group:engineering"
+  },
+  {
+    "user": "user:bob",
+    "relation": "member",
+    "object": "group:engineering"
+  },
+  {
+    "user": "user:alice",
+    "relation": "owner",
+    "object": "document:doc1"
+  },
+  {
+    "user": "user:carol",
+    "relation": "editor",
+    "object": "document:doc1"
+  },
+  {
+    "user": "group:engineering#member",
+    "relation": "viewer",
+    "object": "document:doc1"
+  },
+  {
+    "user": "user:bob",
+    "relation": "viewer",
+    "object": "document:doc2"
+  },
+  {
+    "user": "user:carol",
+    "relation": "owner",
+    "object": "document:doc2"
+  }
+]
